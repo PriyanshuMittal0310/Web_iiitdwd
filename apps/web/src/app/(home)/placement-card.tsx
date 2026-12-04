@@ -96,7 +96,9 @@ function StatCard({
 }) {
   return (
     <div className="flex flex-col p-3 sm:p-4 bg-white border border-gray-200 rounded-lg shadow-xs">
-      <p className="text-xs sm:text-sm font-medium text-gray-500 mb-0.5 sm:mb-1 truncate">{label}</p>
+      <p className="text-xs sm:text-sm font-medium text-gray-500 mb-0.5 sm:mb-1 truncate">
+        {label}
+      </p>
       <p className="text-lg sm:text-2xl font-bold text-gray-900 truncate">
         {value}
         {value !== "-" && suffix}
@@ -235,21 +237,28 @@ export default function PlacementCard() {
             <div className="grid grid-cols-2 gap-4">
               <StatCard label="Companies" value={d.companies} />
               <StatCard label="Offers" value={d.offers} />
-              <StatCard label="Highest CTC" value={d.highestCTC} suffix=" LPA" />
+              <StatCard
+                label="Highest CTC"
+                value={d.highestCTC}
+                suffix=" LPA"
+              />
               <StatCard label="Average CTC" value={d.avgCTC} suffix=" LPA" />
               <StatCard label="Median CTC" value={d.medianCTC} suffix=" LPA" />
               <StatCard label="Placement Rate" value={d.placement} suffix="%" />
             </div>
             {activeYear === "2026" && (
               <p className="text-xs text-gray-500 mt-2 bg-gray-50 p-2 rounded-md border border-gray-100">
-                * Note: Data for 2026 is based on the latest available statistics.
+                * Note: Data for 2026 is based on the latest available
+                statistics.
               </p>
             )}
           </div>
 
           {/* Right: Chart */}
           <div className="lg:col-span-2 border border-gray-200 rounded-lg p-5">
-            <h3 className="text-sm font-semibold text-gray-700 mb-4">CTC Growth Trend</h3>
+            <h3 className="text-sm font-semibold text-gray-700 mb-4">
+              CTC Growth Trend
+            </h3>
             <div className="h-64">
               <CTCChart />
             </div>

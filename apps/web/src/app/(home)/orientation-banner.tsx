@@ -139,13 +139,20 @@ export default function OrientationBanner() {
 
                   {/* Title */}
                   <h3 className="text-xl sm:text-2xl md:text-[1.85rem] lg:text-[2rem] xl:text-[2.25rem] font-black text-[#193654] leading-[1.25] mb-2.5 tracking-tight">
-                    Hon&apos;ble Rajya Sabha MP Prof. M. Nagaraja Visits IIIT Dharwad
+                    Hon&apos;ble Rajya Sabha MP Prof. M. Nagaraja Visits IIIT
+                    Dharwad
                   </h3>
                   <div className="h-0.5 sm:h-1 w-12 sm:w-16 bg-[#193654] rounded-full mb-3.5 sm:mb-4" />
 
                   {/* Description */}
                   <p className="text-gray-800 mb-5 text-sm sm:text-[15px] lg:text-base leading-relaxed font-normal">
-                    IIIT Dharwad was delighted to welcome Hon&apos;ble Prof. M. Nagaraja, Member of Parliament (Rajya Sabha), Karnataka, to its campus. During his visit, he interacted with Director Prof. S. R. Mahadeva Prasanna, faculty members, and the technical team, witnessing demonstrations of cutting-edge BHASHINI-enabled speech and language translation technologies.
+                    IIIT Dharwad was delighted to welcome Hon&apos;ble Prof. M.
+                    Nagaraja, Member of Parliament (Rajya Sabha), Karnataka, to
+                    its campus. During his visit, he interacted with Director
+                    Prof. S. R. Mahadeva Prasanna, faculty members, and the
+                    technical team, witnessing demonstrations of cutting-edge
+                    BHASHINI-enabled speech and language translation
+                    technologies.
                   </p>
 
                   {/* Event Details Grid */}
@@ -155,8 +162,12 @@ export default function OrientationBanner() {
                         <IconBuildingBank size={20} />
                       </div>
                       <div className="min-w-0">
-                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">Dignitary</p>
-                        <p className="text-sm font-black text-[#193654] leading-snug truncate">Prof. M. Nagaraja, MP</p>
+                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">
+                          Dignitary
+                        </p>
+                        <p className="text-sm font-black text-[#193654] leading-snug truncate">
+                          Prof. M. Nagaraja, MP
+                        </p>
                       </div>
                     </div>
 
@@ -165,8 +176,12 @@ export default function OrientationBanner() {
                         <IconLanguage size={20} />
                       </div>
                       <div className="min-w-0">
-                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">Key Highlight</p>
-                        <p className="text-sm font-black text-[#193654] leading-snug">BHASHINI Multilingual Tech</p>
+                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">
+                          Key Highlight
+                        </p>
+                        <p className="text-sm font-black text-[#193654] leading-snug">
+                          BHASHINI Multilingual Tech
+                        </p>
                       </div>
                     </div>
 
@@ -175,8 +190,12 @@ export default function OrientationBanner() {
                         <IconMapPin size={20} />
                       </div>
                       <div className="min-w-0">
-                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">Venue</p>
-                        <p className="text-sm font-black text-[#193654] leading-snug">IIIT Dharwad Campus</p>
+                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">
+                          Venue
+                        </p>
+                        <p className="text-sm font-black text-[#193654] leading-snug">
+                          IIIT Dharwad Campus
+                        </p>
                       </div>
                     </div>
                   </div>
@@ -188,28 +207,64 @@ export default function OrientationBanner() {
                     </p>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-xs sm:text-[13px] text-gray-900 font-medium">
                       <div className="flex items-start gap-2.5">
-                        <IconCircleCheck size={16} className="text-[#193654] shrink-0 mt-0.5" />
-                        <span className="leading-snug">Interactive session with Director, faculty members &amp; technical team</span>
+                        <IconCircleCheck
+                          size={16}
+                          className="text-[#193654] shrink-0 mt-0.5"
+                        />
+                        <span className="leading-snug">
+                          Interactive session with Director, faculty members
+                          &amp; technical team
+                        </span>
                       </div>
                       <div className="flex items-start gap-2.5">
-                        <IconCircleCheck size={16} className="text-[#193654] shrink-0 mt-0.5" />
-                        <span className="leading-snug">Demonstration of BHASHINI speech &amp; language translation system</span>
+                        <IconCircleCheck
+                          size={16}
+                          className="text-[#193654] shrink-0 mt-0.5"
+                        />
+                        <span className="leading-snug">
+                          Demonstration of BHASHINI speech &amp; language
+                          translation system
+                        </span>
                       </div>
                       <div className="flex items-start gap-2.5">
-                        <IconCircleCheck size={16} className="text-[#193654] shrink-0 mt-0.5" />
-                        <span className="leading-snug">Translation across Malayalam, Kannada, English &amp; other Indian languages</span>
+                        <IconCircleCheck
+                          size={16}
+                          className="text-[#193654] shrink-0 mt-0.5"
+                        />
+                        <span className="leading-snug">
+                          Translation across Malayalam, Kannada, English &amp;
+                          other Indian languages
+                        </span>
                       </div>
                       <div className="flex items-start gap-2.5">
-                        <IconCircleCheck size={16} className="text-[#193654] shrink-0 mt-0.5" />
-                        <span className="leading-snug">Appreciation for language technologies developed for tribal languages</span>
+                        <IconCircleCheck
+                          size={16}
+                          className="text-[#193654] shrink-0 mt-0.5"
+                        />
+                        <span className="leading-snug">
+                          Appreciation for language technologies developed for
+                          tribal languages
+                        </span>
                       </div>
                       <div className="flex items-start gap-2.5">
-                        <IconCircleCheck size={16} className="text-[#193654] shrink-0 mt-0.5" />
-                        <span className="leading-snug">Confidence in IIIT Dharwad emerging as a leading tech centre of excellence</span>
+                        <IconCircleCheck
+                          size={16}
+                          className="text-[#193654] shrink-0 mt-0.5"
+                        />
+                        <span className="leading-snug">
+                          Confidence in IIIT Dharwad emerging as a leading tech
+                          centre of excellence
+                        </span>
                       </div>
                       <div className="flex items-start gap-2.5">
-                        <IconCircleCheck size={16} className="text-[#193654] shrink-0 mt-0.5" />
-                        <span className="leading-snug">Interaction attended by Dr. K. T. Deepak (Associate Prof.) &amp; faculty</span>
+                        <IconCircleCheck
+                          size={16}
+                          className="text-[#193654] shrink-0 mt-0.5"
+                        />
+                        <span className="leading-snug">
+                          Interaction attended by Dr. K. T. Deepak (Associate
+                          Prof.) &amp; faculty
+                        </span>
                       </div>
                     </div>
                   </div>
@@ -274,13 +329,19 @@ export default function OrientationBanner() {
 
                   {/* Title */}
                   <h3 className="text-xl sm:text-2xl md:text-[1.85rem] lg:text-[2rem] xl:text-[2.25rem] font-black text-[#193654] leading-[1.25] mb-2.5 tracking-tight">
-                    Team ICARUS: 4th Place &amp; ₹2 Lakh Prize at ISRO Robotics Challenge
+                    Team ICARUS: 4th Place &amp; ₹2 Lakh Prize at ISRO Robotics
+                    Challenge
                   </h3>
                   <div className="h-0.5 sm:h-1 w-12 sm:w-16 bg-[#193654] rounded-full mb-3.5 sm:mb-4" />
 
                   {/* Description */}
                   <p className="text-gray-800 mb-5 text-sm sm:text-[15px] lg:text-base leading-relaxed font-normal">
-                    Team ICARUS of IIIT Dharwad secured 4th place nationally and a ₹2 Lakh cash prize at the ISRO Robotics Challenge (IRoC-U 2026) organized by U R Rao Satellite Centre (URSC), Bengaluru. Competing among ~590 teams nationwide, the team developed an autonomous, GPS-denied UAV and base station system for planetary exploration.
+                    Team ICARUS of IIIT Dharwad secured 4th place nationally and
+                    a ₹2 Lakh cash prize at the ISRO Robotics Challenge (IRoC-U
+                    2026) organized by U R Rao Satellite Centre (URSC),
+                    Bengaluru. Competing among ~590 teams nationwide, the team
+                    developed an autonomous, GPS-denied UAV and base station
+                    system for planetary exploration.
                   </p>
 
                   {/* Details Grid */}
@@ -290,8 +351,12 @@ export default function OrientationBanner() {
                         <IconTrophy size={20} />
                       </div>
                       <div className="min-w-0">
-                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">Award</p>
-                        <p className="text-sm font-black text-[#193654] leading-snug">4th Place (₹2 Lakh)</p>
+                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">
+                          Award
+                        </p>
+                        <p className="text-sm font-black text-[#193654] leading-snug">
+                          4th Place (₹2 Lakh)
+                        </p>
                       </div>
                     </div>
 
@@ -300,8 +365,12 @@ export default function OrientationBanner() {
                         <IconRocket size={20} />
                       </div>
                       <div className="min-w-0">
-                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">Competition</p>
-                        <p className="text-sm font-black text-[#193654] leading-snug">IRoC-U 2026</p>
+                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">
+                          Competition
+                        </p>
+                        <p className="text-sm font-black text-[#193654] leading-snug">
+                          IRoC-U 2026
+                        </p>
                       </div>
                     </div>
 
@@ -310,8 +379,12 @@ export default function OrientationBanner() {
                         <IconUsers size={20} />
                       </div>
                       <div className="min-w-0">
-                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">Finalists</p>
-                        <p className="text-sm font-black text-[#193654] leading-snug">Top 20 of ~590 Teams</p>
+                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">
+                          Finalists
+                        </p>
+                        <p className="text-sm font-black text-[#193654] leading-snug">
+                          Top 20 of ~590 Teams
+                        </p>
                       </div>
                     </div>
                   </div>
@@ -323,20 +396,43 @@ export default function OrientationBanner() {
                     </p>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-xs sm:text-[13px] text-gray-900 font-medium">
                       <div className="flex items-start gap-2.5">
-                        <IconCircleCheck size={17} className="text-[#193654] shrink-0 mt-0.5" />
-                        <span className="leading-snug">4th Place national finish with ₹2 Lakh cash award</span>
+                        <IconCircleCheck
+                          size={17}
+                          className="text-[#193654] shrink-0 mt-0.5"
+                        />
+                        <span className="leading-snug">
+                          4th Place national finish with ₹2 Lakh cash award
+                        </span>
                       </div>
                       <div className="flex items-start gap-2.5">
-                        <IconCircleCheck size={17} className="text-[#193654] shrink-0 mt-0.5" />
-                        <span className="leading-snug">Selected among top 20 finalists from ~590 registered teams</span>
+                        <IconCircleCheck
+                          size={17}
+                          className="text-[#193654] shrink-0 mt-0.5"
+                        />
+                        <span className="leading-snug">
+                          Selected among top 20 finalists from ~590 registered
+                          teams
+                        </span>
                       </div>
                       <div className="flex items-start gap-2.5">
-                        <IconCircleCheck size={17} className="text-[#193654] shrink-0 mt-0.5" />
-                        <span className="leading-snug">Built GPS-denied autonomous UAV with base station docking</span>
+                        <IconCircleCheck
+                          size={17}
+                          className="text-[#193654] shrink-0 mt-0.5"
+                        />
+                        <span className="leading-snug">
+                          Built GPS-denied autonomous UAV with base station
+                          docking
+                        </span>
                       </div>
                       <div className="flex items-start gap-2.5">
-                        <IconCircleCheck size={17} className="text-[#193654] shrink-0 mt-0.5" />
-                        <span className="leading-snug">Successfully detected all visual instances in competition arena</span>
+                        <IconCircleCheck
+                          size={17}
+                          className="text-[#193654] shrink-0 mt-0.5"
+                        />
+                        <span className="leading-snug">
+                          Successfully detected all visual instances in
+                          competition arena
+                        </span>
                       </div>
                     </div>
                   </div>
@@ -349,17 +445,28 @@ export default function OrientationBanner() {
                     </div>
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 sm:gap-2 text-xs sm:text-[13px] text-gray-900">
                       <div>
-                        <span className="font-extrabold text-[#193654]">Faculty Mentor:</span>{" "}
-                        <span className="text-gray-800 font-medium">Prof. Mallikarjun Kande</span>
+                        <span className="font-extrabold text-[#193654]">
+                          Faculty Mentor:
+                        </span>{" "}
+                        <span className="text-gray-800 font-medium">
+                          Prof. Mallikarjun Kande
+                        </span>
                       </div>
                       <div>
-                        <span className="font-extrabold text-[#193654]">Team Lead:</span>{" "}
-                        <span className="text-gray-800 font-medium">Jayesh Patil (3rd-yr CSE)</span>
+                        <span className="font-extrabold text-[#193654]">
+                          Team Lead:
+                        </span>{" "}
+                        <span className="text-gray-800 font-medium">
+                          Jayesh Patil (3rd-yr CSE)
+                        </span>
                       </div>
                       <div className="sm:col-span-2 pt-1 border-t border-gray-100 mt-1">
-                        <span className="font-extrabold text-[#193654]">Team Members:</span>{" "}
+                        <span className="font-extrabold text-[#193654]">
+                          Team Members:
+                        </span>{" "}
                         <span className="text-gray-800 font-medium leading-relaxed">
-                          Aswin Joseph Sunny, Priyanshu Mittal, Ankit Dash, Raskin Verma, Muhammad Rehan, Saksham
+                          Aswin Joseph Sunny, Priyanshu Mittal, Ankit Dash,
+                          Raskin Verma, Muhammad Rehan, Saksham
                         </span>
                       </div>
                     </div>
@@ -441,8 +548,12 @@ export default function OrientationBanner() {
 
                     {/* Card Footer */}
                     <div className="relative z-10 pt-3 border-t border-white/15 flex items-center justify-between text-xs text-gray-200">
-                      <span className="font-semibold">Synopsys RTL-to-GDSII</span>
-                      <span className="text-white font-black">GlobalFoundries</span>
+                      <span className="font-semibold">
+                        Synopsys RTL-to-GDSII
+                      </span>
+                      <span className="text-white font-black">
+                        GlobalFoundries
+                      </span>
                     </div>
                   </div>
                 </div>
@@ -463,7 +574,10 @@ export default function OrientationBanner() {
 
                   {/* Description */}
                   <p className="text-gray-800 mb-5 text-sm sm:text-[15px] lg:text-base leading-relaxed font-normal">
-                    Students from the VLSI Club designed SIDHARUD1, a GPIO Extender chip built using a complete RTL-to-GDSII design flow, fabricated through Synopsys and GlobalFoundries' MPW Shuttle Program.
+                    Students from the VLSI Club designed SIDHARUD1, a GPIO
+                    Extender chip built using a complete RTL-to-GDSII design
+                    flow, fabricated through Synopsys and GlobalFoundries' MPW
+                    Shuttle Program.
                   </p>
 
                   {/* Details Grid */}
@@ -473,8 +587,12 @@ export default function OrientationBanner() {
                         <IconCpu size={20} />
                       </div>
                       <div className="min-w-0">
-                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">Technology</p>
-                        <p className="text-sm font-black text-[#193654] leading-snug">180nm CMOS</p>
+                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">
+                          Technology
+                        </p>
+                        <p className="text-sm font-black text-[#193654] leading-snug">
+                          180nm CMOS
+                        </p>
                       </div>
                     </div>
 
@@ -483,8 +601,12 @@ export default function OrientationBanner() {
                         <IconRocket size={20} />
                       </div>
                       <div className="min-w-0">
-                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">Foundry</p>
-                        <p className="text-sm font-black text-[#193654] leading-snug">GlobalFoundries</p>
+                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">
+                          Foundry
+                        </p>
+                        <p className="text-sm font-black text-[#193654] leading-snug">
+                          GlobalFoundries
+                        </p>
                       </div>
                     </div>
 
@@ -493,8 +615,12 @@ export default function OrientationBanner() {
                         <IconCircleCheck size={20} />
                       </div>
                       <div className="min-w-0">
-                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">Flow</p>
-                        <p className="text-sm font-black text-[#193654] leading-snug">RTL to GDSII</p>
+                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">
+                          Flow
+                        </p>
+                        <p className="text-sm font-black text-[#193654] leading-snug">
+                          RTL to GDSII
+                        </p>
                       </div>
                     </div>
                   </div>
@@ -506,20 +632,40 @@ export default function OrientationBanner() {
                     </p>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-xs sm:text-[13px] text-gray-900 font-medium">
                       <div className="flex items-start gap-2.5">
-                        <IconCircleCheck size={16} className="text-[#193654] shrink-0 mt-0.5" />
-                        <span className="leading-snug">Fabricated on GlobalFoundries 180nm process</span>
+                        <IconCircleCheck
+                          size={16}
+                          className="text-[#193654] shrink-0 mt-0.5"
+                        />
+                        <span className="leading-snug">
+                          Fabricated on GlobalFoundries 180nm process
+                        </span>
                       </div>
                       <div className="flex items-start gap-2.5">
-                        <IconCircleCheck size={16} className="text-[#193654] shrink-0 mt-0.5" />
-                        <span className="leading-snug">Final GDS successfully submitted for tape-out</span>
+                        <IconCircleCheck
+                          size={16}
+                          className="text-[#193654] shrink-0 mt-0.5"
+                        />
+                        <span className="leading-snug">
+                          Final GDS successfully submitted for tape-out
+                        </span>
                       </div>
                       <div className="flex items-start gap-2.5">
-                        <IconCircleCheck size={16} className="text-[#193654] shrink-0 mt-0.5" />
-                        <span className="leading-snug">End-to-end student design using Synopsys EDA tools</span>
+                        <IconCircleCheck
+                          size={16}
+                          className="text-[#193654] shrink-0 mt-0.5"
+                        />
+                        <span className="leading-snug">
+                          End-to-end student design using Synopsys EDA tools
+                        </span>
                       </div>
                       <div className="flex items-start gap-2.5">
-                        <IconCircleCheck size={16} className="text-[#193654] shrink-0 mt-0.5" />
-                        <span className="leading-snug">Synopsys University MPW Shuttle Program participant</span>
+                        <IconCircleCheck
+                          size={16}
+                          className="text-[#193654] shrink-0 mt-0.5"
+                        />
+                        <span className="leading-snug">
+                          Synopsys University MPW Shuttle Program participant
+                        </span>
                       </div>
                     </div>
                   </div>
@@ -531,9 +677,12 @@ export default function OrientationBanner() {
                       <span>VLSI Design Team (Students)</span>
                     </div>
                     <div className="text-xs sm:text-[13px] text-gray-900 leading-relaxed">
-                      <span className="font-extrabold text-[#193654]">Student Designers:</span>{" "}
+                      <span className="font-extrabold text-[#193654]">
+                        Student Designers:
+                      </span>{" "}
                       <span className="text-gray-800 font-medium">
-                        Shiva Shankar B, Mithil A, Rakesh Patidar, Aditya V S, Divyansh M, Sumeet P, and team members.
+                        Shiva Shankar B, Mithil A, Rakesh Patidar, Aditya V S,
+                        Divyansh M, Sumeet P, and team members.
                       </span>
                     </div>
                   </div>
@@ -603,7 +752,10 @@ export default function OrientationBanner() {
 
                   {/* Description */}
                   <p className="text-gray-800 mb-5 text-sm sm:text-[15px] lg:text-base leading-relaxed font-normal">
-                    IIIT Dharwad secured 2nd place and a ₹3 Lakh cash prize at the LEAP Hackathon Hubballi Edition, recognized for practical innovation and problem-solving in Smart Logistics and Urban Commerce.
+                    IIIT Dharwad secured 2nd place and a ₹3 Lakh cash prize at
+                    the LEAP Hackathon Hubballi Edition, recognized for
+                    practical innovation and problem-solving in Smart Logistics
+                    and Urban Commerce.
                   </p>
 
                   {/* Details Grid */}
@@ -613,8 +765,12 @@ export default function OrientationBanner() {
                         <IconCalendarEvent size={20} />
                       </div>
                       <div className="min-w-0">
-                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">Date</p>
-                        <p className="text-sm font-black text-[#193654] leading-snug">7-8 Oct 2026</p>
+                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">
+                          Date
+                        </p>
+                        <p className="text-sm font-black text-[#193654] leading-snug">
+                          7-8 Oct 2026
+                        </p>
                       </div>
                     </div>
 
@@ -623,8 +779,12 @@ export default function OrientationBanner() {
                         <IconTrophy size={20} />
                       </div>
                       <div className="min-w-0">
-                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">Award</p>
-                        <p className="text-sm font-black text-[#193654] leading-snug">₹3 Lakh Prize</p>
+                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">
+                          Award
+                        </p>
+                        <p className="text-sm font-black text-[#193654] leading-snug">
+                          ₹3 Lakh Prize
+                        </p>
                       </div>
                     </div>
 
@@ -633,8 +793,12 @@ export default function OrientationBanner() {
                         <IconMapPin size={20} />
                       </div>
                       <div className="min-w-0">
-                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">Venue</p>
-                        <p className="text-sm font-black text-[#193654] leading-snug">IIIT Dharwad</p>
+                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">
+                          Venue
+                        </p>
+                        <p className="text-sm font-black text-[#193654] leading-snug">
+                          IIIT Dharwad
+                        </p>
                       </div>
                     </div>
                   </div>
@@ -646,20 +810,40 @@ export default function OrientationBanner() {
                     </p>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5 sm:gap-3 text-xs sm:text-[13px] text-gray-900 font-medium">
                       <div className="flex items-start gap-2.5">
-                        <IconCircleCheck size={16} className="text-[#193654] shrink-0 mt-0.5" />
-                        <span className="leading-snug">Won ₹3,00,000 Cash Prize</span>
+                        <IconCircleCheck
+                          size={16}
+                          className="text-[#193654] shrink-0 mt-0.5"
+                        />
+                        <span className="leading-snug">
+                          Won ₹3,00,000 Cash Prize
+                        </span>
                       </div>
                       <div className="flex items-start gap-2.5">
-                        <IconCircleCheck size={16} className="text-[#193654] shrink-0 mt-0.5" />
-                        <span className="leading-snug">2nd Place among 25 competing teams</span>
+                        <IconCircleCheck
+                          size={16}
+                          className="text-[#193654] shrink-0 mt-0.5"
+                        />
+                        <span className="leading-snug">
+                          2nd Place among 25 competing teams
+                        </span>
                       </div>
                       <div className="flex items-start gap-2.5">
-                        <IconCircleCheck size={16} className="text-[#193654] shrink-0 mt-0.5" />
-                        <span className="leading-snug">Theme: Smart Logistics &amp; Urban Commerce</span>
+                        <IconCircleCheck
+                          size={16}
+                          className="text-[#193654] shrink-0 mt-0.5"
+                        />
+                        <span className="leading-snug">
+                          Theme: Smart Logistics &amp; Urban Commerce
+                        </span>
                       </div>
                       <div className="flex items-start gap-2.5">
-                        <IconCircleCheck size={16} className="text-[#193654] shrink-0 mt-0.5" />
-                        <span className="leading-snug">Organised by TiE Bangalore &amp; K-tech</span>
+                        <IconCircleCheck
+                          size={16}
+                          className="text-[#193654] shrink-0 mt-0.5"
+                        />
+                        <span className="leading-snug">
+                          Organised by TiE Bangalore &amp; K-tech
+                        </span>
                       </div>
                     </div>
                   </div>
@@ -713,7 +897,11 @@ export default function OrientationBanner() {
 
                   {/* Description */}
                   <p className="text-gray-800 mb-5 text-sm sm:text-[15px] lg:text-base leading-relaxed font-normal">
-                    Ms. Garima Sharma, IRS, Director (IIITs), Ministry of Education, Government of India, visited IIIT Dharwad on 7 October 2026. During the visit, she reviewed ongoing Phase-II campus infrastructure development, toured academic facilities, and interacted with faculty and students.
+                    Ms. Garima Sharma, IRS, Director (IIITs), Ministry of
+                    Education, Government of India, visited IIIT Dharwad on 7
+                    October 2026. During the visit, she reviewed ongoing
+                    Phase-II campus infrastructure development, toured academic
+                    facilities, and interacted with faculty and students.
                   </p>
 
                   {/* Event Details Grid */}
@@ -723,8 +911,12 @@ export default function OrientationBanner() {
                         <IconCalendarEvent size={20} />
                       </div>
                       <div className="min-w-0">
-                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">Date</p>
-                        <p className="text-sm font-black text-[#193654] leading-snug">7th Oct 2026</p>
+                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">
+                          Date
+                        </p>
+                        <p className="text-sm font-black text-[#193654] leading-snug">
+                          7th Oct 2026
+                        </p>
                       </div>
                     </div>
 
@@ -733,8 +925,12 @@ export default function OrientationBanner() {
                         <IconMapPin size={20} />
                       </div>
                       <div className="min-w-0">
-                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">Venue</p>
-                        <p className="text-sm font-black text-[#193654] leading-snug">IIIT Dharwad</p>
+                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">
+                          Venue
+                        </p>
+                        <p className="text-sm font-black text-[#193654] leading-snug">
+                          IIIT Dharwad
+                        </p>
                       </div>
                     </div>
                   </div>
@@ -746,20 +942,40 @@ export default function OrientationBanner() {
                     </p>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5 sm:gap-3 text-xs sm:text-[13px] text-gray-900 font-medium">
                       <div className="flex items-start gap-2.5">
-                        <IconCircleCheck size={16} className="text-[#193654] shrink-0 mt-0.5" />
-                        <span className="leading-snug">Phase-II Development Review</span>
+                        <IconCircleCheck
+                          size={16}
+                          className="text-[#193654] shrink-0 mt-0.5"
+                        />
+                        <span className="leading-snug">
+                          Phase-II Development Review
+                        </span>
                       </div>
                       <div className="flex items-start gap-2.5">
-                        <IconCircleCheck size={16} className="text-[#193654] shrink-0 mt-0.5" />
-                        <span className="leading-snug">R&amp;D Labs &amp; Research Showcase</span>
+                        <IconCircleCheck
+                          size={16}
+                          className="text-[#193654] shrink-0 mt-0.5"
+                        />
+                        <span className="leading-snug">
+                          R&amp;D Labs &amp; Research Showcase
+                        </span>
                       </div>
                       <div className="flex items-start gap-2.5">
-                        <IconCircleCheck size={16} className="text-[#193654] shrink-0 mt-0.5" />
-                        <span className="leading-snug">Campus Facilities Tour</span>
+                        <IconCircleCheck
+                          size={16}
+                          className="text-[#193654] shrink-0 mt-0.5"
+                        />
+                        <span className="leading-snug">
+                          Campus Facilities Tour
+                        </span>
                       </div>
                       <div className="flex items-start gap-2.5">
-                        <IconCircleCheck size={16} className="text-[#193654] shrink-0 mt-0.5" />
-                        <span className="leading-snug">Faculty &amp; Student Interaction</span>
+                        <IconCircleCheck
+                          size={16}
+                          className="text-[#193654] shrink-0 mt-0.5"
+                        />
+                        <span className="leading-snug">
+                          Faculty &amp; Student Interaction
+                        </span>
                       </div>
                     </div>
                   </div>
@@ -799,7 +1015,10 @@ export default function OrientationBanner() {
 
                   {/* Description */}
                   <p className="text-gray-800 mb-5 text-sm sm:text-[15px] lg:text-base leading-relaxed font-normal">
-                    Annual orientation program for the incoming batch of undergraduate students, welcoming students and parents to IIIT Dharwad and providing comprehensive introductions to academic curriculums and campus facilities.
+                    Annual orientation program for the incoming batch of
+                    undergraduate students, welcoming students and parents to
+                    IIIT Dharwad and providing comprehensive introductions to
+                    academic curriculums and campus facilities.
                   </p>
 
                   {/* Event Details Grid */}
@@ -809,8 +1028,12 @@ export default function OrientationBanner() {
                         <IconCalendarEvent size={20} />
                       </div>
                       <div className="min-w-0">
-                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">Date</p>
-                        <p className="text-sm font-black text-[#193654] leading-snug">20th Aug 2026</p>
+                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">
+                          Date
+                        </p>
+                        <p className="text-sm font-black text-[#193654] leading-snug">
+                          20th Aug 2026
+                        </p>
                       </div>
                     </div>
 
@@ -819,8 +1042,12 @@ export default function OrientationBanner() {
                         <IconClock size={20} />
                       </div>
                       <div className="min-w-0">
-                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">Time</p>
-                        <p className="text-sm font-black text-[#193654] leading-snug">9:30 AM</p>
+                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">
+                          Time
+                        </p>
+                        <p className="text-sm font-black text-[#193654] leading-snug">
+                          9:30 AM
+                        </p>
                       </div>
                     </div>
 
@@ -829,8 +1056,12 @@ export default function OrientationBanner() {
                         <IconMapPin size={20} />
                       </div>
                       <div className="min-w-0">
-                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">Venue</p>
-                        <p className="text-sm font-black text-[#193654] leading-snug">M-Block Campus</p>
+                        <p className="text-[11px] uppercase tracking-wider font-extrabold text-[#193654]/75">
+                          Venue
+                        </p>
+                        <p className="text-sm font-black text-[#193654] leading-snug">
+                          M-Block Campus
+                        </p>
                       </div>
                     </div>
                   </div>
@@ -876,7 +1107,7 @@ export default function OrientationBanner() {
           </button>
 
           <div className="flex items-center gap-1.5 sm:gap-2">
-            {[0, 1, 2, 3, 4, 5].map((index) => (
+            {[0, 1, 2, 3, 4, 5].map(index => (
               <button
                 key={index}
                 onClick={() => scrollTo(index)}
