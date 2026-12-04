@@ -167,5 +167,185 @@
     "directorsMessage": "Director's",
     "messageWord": "Message"
   },
+  "rti": {
+    "actName": "Right to Information (RTI)",
+    "introText": "is an Act of the Indian Parliament enforced from the year 2005, to provide for a practical regime for citizens to secure access to information under the control of public authorities. This aims to promote transparency and accountability in the working of every public authority.",
+    "addressLabel": "Address:",
+    "rtiCell": "RTI cell",
+    "instituteName": "Indian Institute of Information Technology Dharwad.",
+    "addressLine1": "Ittigatti Road, Near Sattur Colony,",
+    "addressLine2": "Dharwad-580009, Karnataka",
+    "pioLink": "Public Information Officers",
+    "disclosureLink": "RTI Section 4 Disclosure"
+  },
+  "annualReports": {
+    "title": "Annual Reports",
+    "subtitle": "Explore the progressive journey, academic achievements, and financial audits of IIIT Dharwad over the years.",
+    "empty": "No annual reports available yet. Please add them in the Sanity CMS.",
+    "noCover": "No Cover Image",
+    "viewDocument": "View Document"
+  },
+  "icc": {
+    "title": "Internal Complaints Committee",
+    "actButton": "Sexual harassment of women act and rules",
+    "detailsButton": "Committee details",
+    "contactButton": "Contact ICC"
+  },
+  "mou": {
+    "title": "IIIT Dharwad - Memorandum of Understanding",
+    "subtitle": "Collaborative partnerships for academic and research excellence",
+    "searchPlaceholder": "Search by name, partner or overview...",
+    "filterYear": "Filter by year",
+    "allYears": "All Years",
+    "colSlNo": "Sl. No",
+    "colName": "Name of the MoU",
+    "colYear": "Year",
+    "colOverview": "Brief Overview",
+    "colPartners": "MoU Partners",
+    "notAvailable": "Not available",
+    "noResults": "No MoUs found matching your search criteria",
+    "lastUpdated": "Last updated: April 2025"
+  },
+  "reservation": {
+    "title": "Reservation Policy",
+    "p1": "The Indian Institute of Information Technology Dharwad (IIIT Dharwad), an Institute of National Importance established under the IIIT (PPP) Act, 2017, follows the reservation policies and instructions issued by the Government of India from time to time in matters relating to admissions and recruitment.",
+    "p2": "Reservation for various categories, including Scheduled Castes (SC), Scheduled Tribes (ST), Other Backward Classes – Non-Creamy Layer (OBC-NCL), Economically Weaker Sections (EWS), and Persons with Benchmark Disabilities (PwBD), shall be implemented as per the applicable Government of India rules, notifications, and orders.",
+    "p3": "The Institute maintains reservation rosters and implements reservation in recruitment and admissions in accordance with the applicable Acts, Rules, and instructions issued by the Ministry of Education, Government of India, and other competent authorities from time to time."
+  },
+  "scholarship": {
+    "title": "Scholarships",
+    "meritorious": "All Meritorious Scholarships",
+    "tentativeDocs": "Tentative Documents Required",
+    "obcCategory": "OBC Category",
+    "pwdCategory": "PWD Category",
+    "scCategory": "SC Category",
+    "viewPdf": "View PDF"
+  },
+  "nirf": {
+    "title": "NIRF",
+    "subtitle": "National Institutional Ranking Framework",
+    "intro1": "The National Institutional Ranking Framework (NIRF) was approved by the MHRD and launched by Honourable Minister of Human Resource Development on 29th September 2015.",
+    "intro2": "This framework outlines a methodology to rank institutions across the country. The methodology draws from the overall recommendations and broad understanding arrived at by a Core Committee set up by MHRD, to identify the broad parameters for ranking various universities and institutions.",
+    "parametersTitle": "NIRF Evaluation Parameters",
+    "reportsTitle": "NIRF Reports",
+    "overallReport": "NIRF Overall Report",
+    "engineeringReport": "NIRF Engineering Report",
+    "param1Name": "Teaching, Learning & Resources",
+    "param1Desc": "Evaluates faculty qualifications, student-teacher ratio, financial resources, and infrastructure",
+    "param2Name": "Research and Professional Practice",
+    "param2Desc": "Measures research output, quality publications, IPRs and patents",
+    "param3Name": "Graduation Outcomes",
+    "param3Desc": "Considers graduation rates, median salary, and higher studies placements",
+    "param4Name": "Outreach and Inclusivity",
+    "param4Desc": "Assesses diversity, inclusion policies and regional outreach",
+    "param5Name": "Perception",
+    "param5Desc": "Measures perception among academic peers, employers, and the public"
+  },
+  "tenders": {
+    "active": "ACTIVE",
+    "archive": "ARCHIVE",
+    "colNo": "No.",
+    "colDetails": "Details",
+    "colDownload": "Download",
+    "colPublishDate": "Publish Date",
+    "colDeadline": "Submission Deadline"
+  },
+  "careers": {
+    "title": "Careers",
+    "filterCategory": "Filter by category",
+    "all": "All",
+    "searchPlaceholder": "Search..."
+  },
+  "committee": {
+    "Board of Governors": "Board of Governors",
+    "Building & Works Committee": "Building & Works Committee",
+    "Finance Committee": "Finance Committee",
+    "The Senate": "The Senate",
+    "Senate": "Senate",
+    "Career Guidance Cell": "Career Guidance Cell",
+    "Registrar": "Registrar",
+    "Visitor": "Visitor",
+    "Staff": "Staff",
+    "Public Information Officers (PIO)": "Public Information Officers (PIO)",
+    "Research": "Research"
+  },
+  "mtech": {
+    "title": "M.Tech by Research",
+    "subtitle": "Advanced research opportunities in cutting-edge technology domains",
+    "tabOverview": "Overview",
+    "tabCategories": "Categories",
+    "tabApply": "How to Apply",
+    "tabFaq": "FAQs"
+  },
+  "phd": {
+    "title": "Doctor of Philosophy (Ph.D.)",
+    "subtitle": "Doctoral research opportunities in innovative technology domains",
+    "tabOverview": "Overview",
+    "tabCategories": "Categories",
+    "tabApply": "How to Apply",
+    "tabFaq": "FAQs"
+  },
+  "programsExtra": {
+    "majorBadge": "Major Programs",
+    "majorTitlePrefix": "Expand Your",
+    "majorTitleHighlight": "Impact & Potential",
+    "majorSubtitle": "The Double Major Program is designed to provide students from other departments with the opportunity to gain expertise in an additional discipline.",
+    "minorBadge": "Minor Programs",
+    "minorTitlePrefix": "Diversify Your",
+    "minorTitleHighlight": "Academic Portfolio",
+    "minorSubtitle": "Gain expertise in an additional field of study. Complement your major, enhance your skill set, and open up new career pathways with our specialized minor programs.",
+    "aicBadge": "New Program",
+    "aicTitlePrefix": "B.Tech in",
+    "aicTitleMain": "Artificial Intelligence and Computing (AIC)",
+    "aicExploreCurriculum": "Explore Curriculum",
+    "aicPathways": "AI Pathways: AIC and DSAI"
+  },
+  "studentLife": {
+    "badge": "Student Life",
+    "heroLine1": "EXPERIENCE THE",
+    "heroLine2": "STUDENT",
+    "heroLine3": "COMMUNITY",
+    "heroSubtitle": "At our university, every student can take small steps to reach their giant leaps through unique educational opportunities, student organizations, campus resources and more.",
+    "techClubs": "Technical Clubs",
+    "techClubsDesc": "Find resources and support to help you navigate your technical journey.",
+    "visitTechClubs": "Visit Technical Clubs",
+    "culturalClubs": "Cultural Clubs",
+    "culturalClubsDesc": "Form friendships, show talent, network, and build leadership skills.",
+    "visitCulturalClubs": "Visit Cultural Clubs",
+    "nonTechClubs": "Non-Tech Clubs",
+    "nonTechClubsDesc": "Show your athletic skills and participate in extracurricular activities.",
+    "visitNonTechClubs": "Visit Non Technical Clubs"
+  },
+  "campusTour": {
+    "instituteName": "Indian Institute of Information Technology Dharwad",
+    "title": "Campus Tour",
+    "subtitle": "A 60-acre modern campus designed for innovation, research, and holistic student development"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions"
+  },
+  "gallery": {
+    "title": "Campus Gallery",
+    "subtitle": "Moments, events, and life at IIIT Dharwad",
+    "loading": "Loading gallery...",
+    "empty": "No images available."
+  },
+  "alumni": {
+    "title": "Alumni Network",
+    "subtitle": "Connecting alumni, fostering bonds, and shaping the future together",
+    "statWorldwide": "Alumni Worldwide",
+    "statCountries": "Countries",
+    "statCompanies": "Fortune 500 Companies",
+    "statStartups": "Startups Founded",
+    "testimonialsTitle": "Alumni Testimonials",
+    "searchPlaceholder": "Search alumni by name, company, or role...",
+    "allYears": "All Years"
+  },
+  "websiteTeam": {
+    "title": "Website Team",
+    "subtitle": "The students and contributors behind the IIIT Dharwad web platform",
+    "currentTeam": "Current Team",
+    "alumniTeam": "Alumni Contributors"
+  },
   "nav": {}
 }
