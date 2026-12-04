@@ -9,7 +9,6 @@ import QuickLinksSection from "./quick-links";
 import StatsSection from "./stats-section";
 
 import OrientationBanner from "./orientation-banner";
-import ScrollingNoticeBanner from "@/components/layout/scrolling-notice-banner";
 
 interface GalleryImageApiItem {
   url: string;
@@ -43,7 +42,6 @@ export default async function HomePage(): Promise<ReactElement> {
 
   return (
     <main className="min-h-screen w-full">
-      <ScrollingNoticeBanner />
       <GalleryCarousel images={images} />
       <OrientationBanner />
       <div className="flex flex-col items-center">
