@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import Analytics from "./analytics";
 import "./globals.css";
 import KBarProvider from "./providers/kbar";
+import { LanguageProvider } from "@/i18n/language-provider";
 
 export const metadata: Metadata = {
   title: {
@@ -21,11 +22,13 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className="font-grotesk flex flex-col relative w-full overflow-x-hidden">
-        <KBarProvider>
-          <Header />
-          {children}
-          <Footer />
-        </KBarProvider>
+        <LanguageProvider>
+          <KBarProvider>
+            <Header />
+            {children}
+            <Footer />
+          </KBarProvider>
+        </LanguageProvider>
         <Analytics />
       </body>
     </html>

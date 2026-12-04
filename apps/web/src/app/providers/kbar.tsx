@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import data from "@/data/navigation";
 import { trackEvent } from "@/lib/ga";
@@ -11,15 +11,20 @@ import {
   KBarSearch,
   useKBar,
   useMatches,
+  useRegisterActions,
 } from "kbar";
 import { X } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useLanguage } from "@/i18n/language-provider";
 
 // ---------------------------------------------------------------------------
 // Action generation â€” fully indexes all nav items recursively
 // ---------------------------------------------------------------------------
 
-const generateActions = () => {
+const generateActions = (
+  t: (key: string, fallback?: string) => string,
+  tEntry: (group: string, key: string, fallback?: string) => string
+) => {
   interface Action {
     id: string;
     name: string;
@@ -49,14 +54,26 @@ const generateActions = () => {
     navTab: string,
     breadcrumb: string[]
   ) => {
+    const localizedTitle = tEntry("nav", item.title, item.title);
+    const localizedBreadcrumb = breadcrumb.map(b => tEntry("nav", b, b));
+    const localizedSection =
+      navTab === "Main Menu"
+        ? t("kbar.mainMenu", "Main Menu")
+        : navTab === "Quick Links"
+          ? t("kbar.quickLinks", "Quick Links")
+          : tEntry("nav", navTab, navTab);
+
     if (item.href && item.href !== "#") {
       if (!seenIds.has(item.href)) {
         seenIds.add(item.href);
         actions.push({
           id: item.href,
-          name: item.title,
-          subtitle: breadcrumb.length > 0 ? breadcrumb.join(" › ") : undefined,
-          section: navTab,
+          name: localizedTitle,
+          subtitle:
+            localizedBreadcrumb.length > 0
+              ? localizedBreadcrumb.join(" › ")
+              : undefined,
+          section: localizedSection,
           perform: () => {
             trackEvent({
               action: "kbar_navigation",
@@ -124,13 +141,28 @@ function HighlightedText({ text, query }: { text: string; query: string }) {
 // Provider shell
 // ---------------------------------------------------------------------------
 
+function KBarLocaleActions() {
+  const { t, tEntry } = useLanguage();
+  const actions = useMemo(() => generateActions(t, tEntry), [t, tEntry]);
+  useRegisterActions(actions, [actions]);
+  return null;
+}
+
 export default function CustomKBarProvider({
   children,
 }: {
   children: React.ReactNode;
 }) {
+  const { t, tEntry } = useLanguage();
+  const initialActions = useMemo(
+    () => generateActions(t, tEntry),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    []
+  );
+
   return (
-    <KBarProvider actions={generateActions()}>
+    <KBarProvider actions={initialActions}>
+      <KBarLocaleActions />
       <KBarPortal>
         <KBarPositioner className="z-50 bg-black/30 backdrop-blur-sm flex items-start justify-center pt-[10vh]">
           <KBarAnimator className="w-[92vw] max-w-[980px] rounded-2xl overflow-hidden shadow-2xl bg-white border border-gray-200/60">
@@ -152,7 +184,10 @@ export default function CustomKBarProvider({
               </svg>
               <KBarSearch
                 className="flex-1 py-5 text-[18px] font-normal outline-none border-none bg-transparent text-gray-800 placeholder-gray-400 tracking-[-0.01em]"
-                defaultPlaceholder="Search pages, sections, and more…"
+                defaultPlaceholder={t(
+                  "kbar.searchPlaceholder",
+                  "Search pages, sections, and more…"
+                )}
               />
               <CloseButton />
             </div>

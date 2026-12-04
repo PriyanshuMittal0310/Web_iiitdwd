@@ -4,7 +4,7 @@ import AnnouncementComponent from "./announcement-component";
 
 export default async function TendersUpdatesSection() {
   const tenders = await get<any[]>(queryTenders);
-  
+
   const parseDate = (dateStr: string | undefined | null) => {
     if (!dateStr || !`${dateStr}`.trim() || dateStr === "NA") return null;
     const date = new Date(dateStr);
@@ -30,12 +30,16 @@ export default async function TendersUpdatesSection() {
   }));
 
   if (latestTenders.length === 0) {
-    return <p className="text-sm text-gray-600 px-4">No active tenders at the moment.</p>;
+    return (
+      <p className="text-sm text-gray-600 px-4">
+        No active tenders at the moment.
+      </p>
+    );
   }
 
   return (
-    <AnnouncementComponent 
-      announcements={latestTenders} 
+    <AnnouncementComponent
+      announcements={latestTenders}
       viewAllLink="/tenders"
       viewAllText="View all Tenders"
     />

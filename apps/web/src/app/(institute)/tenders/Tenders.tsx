@@ -21,6 +21,7 @@ import Link from "next/link";
 
 import { useState } from "react";
 import SortSearch from "./SortSearch";
+import { useTranslations } from "@/i18n/language-provider";
 
 type TendersProps = {
   active: Tender[];
@@ -38,6 +39,7 @@ type TabsContentContentProps = {
 
 // idk a better name sorry
 function TabsContentContent({ tabsData: tabsData }: TabsContentContentProps) {
+  const { t } = useTranslations("tenders");
   return (
     <>
       {tabsData.map(({ name, data }) => (
@@ -45,14 +47,18 @@ function TabsContentContent({ tabsData: tabsData }: TabsContentContentProps) {
           <Table>
             <TableHeader className="bg-main">
               <TableRow>
-                <TableHead className="text-white">No.</TableHead>
-                <TableHead className="text-white">Details</TableHead>
-                <TableHead className="text-center text-white">
-                  Download
-                </TableHead>
-                <TableHead className="text-white">Publish Date</TableHead>
+                <TableHead className="text-white">{t("colNo", "No.")}</TableHead>
                 <TableHead className="text-white">
-                  Submission Deadline
+                  {t("colDetails", "Details")}
+                </TableHead>
+                <TableHead className="text-center text-white">
+                  {t("colDownload", "Download")}
+                </TableHead>
+                <TableHead className="text-white">
+                  {t("colPublishDate", "Publish Date")}
+                </TableHead>
+                <TableHead className="text-white">
+                  {t("colDeadline", "Submission Deadline")}
                 </TableHead>
               </TableRow>
             </TableHeader>
@@ -146,6 +152,7 @@ function TabsContentContent({ tabsData: tabsData }: TabsContentContentProps) {
 }
 
 export default function Tenders({ active, archive }: TendersProps) {
+  const { t } = useTranslations("tenders");
   const [selectedTab, setSelectedTab] = useState("active");
   const [activeData, setActiveData] = useState(active);
   const [archiveData, setArchiveData] = useState(archive);
@@ -172,10 +179,10 @@ export default function Tenders({ active, archive }: TendersProps) {
           <div className="flex md:flex-row sm:justify-between w-full flex-col-reverse gap-2">
             <TabsList className="flex">
               <TabsTrigger className="px-8" value="active">
-                ACTIVE
+                {t("active", "ACTIVE")}
               </TabsTrigger>
               <TabsTrigger className="px-8" value="archive">
-                ARCHIVE
+                {t("archive", "ARCHIVE")}
               </TabsTrigger>
             </TabsList>
             <SortSearch
