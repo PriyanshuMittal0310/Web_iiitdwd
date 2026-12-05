@@ -311,7 +311,9 @@ function TopBar(): JSX.Element {
           <span>info@iiitdwd.ac.in</span>
         </a>
       </div>
-      <div className="flex items-center justify-between sm:justify-end gap-x-2.5 sm:gap-x-3.5 gap-y-1 w-full sm:w-auto overflow-x-auto no-scrollbar py-0.5 whitespace-nowrap text-center">
+      {/* Portal links scroll sideways on small screens; the language switcher
+          stays outside the scroll area so it is always visible. */}
+      <div className="flex items-center justify-between sm:justify-end gap-x-2.5 sm:gap-x-3.5 gap-y-1 min-w-0 flex-1 md:flex-none md:ml-auto overflow-x-auto no-scrollbar py-0.5 whitespace-nowrap text-center">
         <Link
           href="https://iiitdwd.samarth.edu.in/index.php/site/login"
           target="_blank"
@@ -352,8 +354,8 @@ function TopBar(): JSX.Element {
         >
           {t("studentsFeePortal", "Students Fee Portal")}
         </Link>
-        <LanguageSwitcher variant="topbar" />
       </div>
+      <LanguageSwitcher variant="topbar" />
     </div>
   );
 }

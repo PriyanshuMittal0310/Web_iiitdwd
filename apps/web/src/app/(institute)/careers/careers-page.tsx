@@ -42,7 +42,7 @@ export default function CareersPage({
   Fulldata: Jobs[];
   categories?: { value: string; title: string }[];
 }): JSX.Element {
-  const { t } = useTranslations("careers");
+  const { t, formatDate } = useTranslations("careers");
   const [updatedJobsData, setUpdatedJobsData] = useState<Jobs[]>(Fulldata);
 
   // ✅ UPDATED SORT LOGIC:
@@ -260,14 +260,14 @@ export default function CareersPage({
                   {job?.lastDate ? (
                     <div className="space-y-1">
                       <div className="font-medium">
-                        {new Date(job.lastDate).toLocaleDateString("en-US", {
+                        {formatDate(job.lastDate, {
                           month: "short",
                           day: "numeric",
                           year: "numeric",
                         })}
                       </div>
                       <div className="text-xs text-gray-600">
-                        {new Date(job.lastDate).toLocaleTimeString("en-US", {
+                        {formatDate(job.lastDate, {
                           hour: "2-digit",
                           minute: "2-digit",
                           hour12: true,

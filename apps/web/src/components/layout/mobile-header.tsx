@@ -179,7 +179,7 @@ export default function MobileHeader({
         <div className="flex items-center">
           <Search size={16} className="mr-3 text-gray-500" />
           <span>
-            {t("header.searchPlaceholder", "What are you looking for?")}
+            {t("header.mobileSearchPrompt", "What are you looking for?")}
           </span>
         </div>
         <span className="text-[11px] font-mono bg-white px-2 py-0.5 rounded border border-gray-200 text-gray-400">

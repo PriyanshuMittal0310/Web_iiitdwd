@@ -22,6 +22,7 @@ import Link from "next/link";
 import { useState } from "react";
 import SortSearch from "./SortSearch";
 import { useTranslations } from "@/i18n/language-provider";
+import { INTL_LOCALES } from "@/i18n/config";
 
 type TendersProps = {
   active: Tender[];
@@ -39,7 +40,9 @@ type TabsContentContentProps = {
 
 // idk a better name sorry
 function TabsContentContent({ tabsData: tabsData }: TabsContentContentProps) {
-  const { t } = useTranslations("tenders");
+  const { t, locale } = useTranslations("tenders");
+  // English keeps the established en-GB format (e.g. "05 Mar 2026").
+  const dateLocale = locale === "en" ? undefined : INTL_LOCALES[locale];
   return (
     <>
       {tabsData.map(({ name, data }) => (
@@ -47,7 +50,9 @@ function TabsContentContent({ tabsData: tabsData }: TabsContentContentProps) {
           <Table>
             <TableHeader className="bg-main">
               <TableRow>
-                <TableHead className="text-white">{t("colNo", "No.")}</TableHead>
+                <TableHead className="text-white">
+                  {t("colNo", "No.")}
+                </TableHead>
                 <TableHead className="text-white">
                   {t("colDetails", "Details")}
                 </TableHead>
@@ -125,7 +130,7 @@ function TabsContentContent({ tabsData: tabsData }: TabsContentContentProps) {
                     )}
                   </TableCell>
                   <TableCell className="text-body font-normal">
-                    {toDateString(tender.publishDate as number)}
+                    {toDateString(tender.publishDate as number, dateLocale)}
                   </TableCell>
                   <TableCell
                     className={cn(
@@ -134,7 +139,10 @@ function TabsContentContent({ tabsData: tabsData }: TabsContentContentProps) {
                       "text-body font-normal"
                     )}
                   >
-                    {toDateTimeString(tender.submissionDeadline as number)}
+                    {toDateTimeString(
+                      tender.submissionDeadline as number,
+                      dateLocale
+                    )}
                   </TableCell>
                 </TableRow>
               ))}

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useTranslations } from "@/i18n/language-provider";
 
 export default function Page() {
-  const { t } = useTranslations("contact");
+  const { t, tRich } = useTranslations("contact");
   return (
     <main>
       <div className="w-full text-title-3 font-normal max-w-xl md:max-w-3xl xl:max-w-5xl mx-auto px-4 md:px-8">
@@ -13,30 +13,24 @@ export default function Page() {
         </h1>
 
         <div className="">
-          {t(
-            "introBefore",
-            "For directions, transportation options, and campus access details, visit our"
-          )}{" "}
-          <Link
-            className="text-main underline"
-            href={"/institute/campus/how-to-reach/"}
-          >
-            {t("howToReachLink", "How to Reach Us")}
-          </Link>{" "}
-          {t(
-            "introMid",
-            "page. To check office timings and availability, refer to our"
-          )}{" "}
-          <Link
-            className="text-main underline"
-            href={"/institute/campus/working-hours/"}
-          >
-            {t("workingHoursLink", "Working Hours")}
-          </Link>{" "}
-          {t(
-            "introAfter",
-            "section. For specific office locations, consult the campus map or departmental websites."
-          )}
+          {tRich("intro", {
+            reach: chunk => (
+              <Link
+                className="text-main underline"
+                href={"/institute/campus/how-to-reach/"}
+              >
+                {chunk}
+              </Link>
+            ),
+            hours: chunk => (
+              <Link
+                className="text-main underline"
+                href={"/institute/campus/working-hours/"}
+              >
+                {chunk}
+              </Link>
+            ),
+          })}
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 my-8 md:my-16">
