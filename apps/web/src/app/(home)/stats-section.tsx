@@ -3,7 +3,7 @@
 import { ReactNode } from "@tabler/icons-react/dist/esm/types";
 import { Building2, IndianRupee, TrendingUp, Users } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
-import { useTranslations } from "@/i18n/language-provider";
+import { useLanguage, useTranslations } from "@/i18n/language-provider";
 
 const stats = [
   {
@@ -78,6 +78,7 @@ function StatCard({
 }) {
   const Icon = stat.icon;
   const count = useCountUp(stat.value ?? 0, 1800, triggered);
+  const { formatNumber } = useLanguage();
 
   return (
     <div
@@ -114,7 +115,7 @@ function StatCard({
           {/* animated count */}
           {stat.value !== null && (
             <span className="text-[#1a2744] font-black text-2xl sm:text-3xl md:text-5xl leading-none tracking-tight">
-              {triggered ? count.toLocaleString() : 0}
+              {formatNumber(triggered ? count : 0)}
             </span>
           )}
           {/* suffix */}

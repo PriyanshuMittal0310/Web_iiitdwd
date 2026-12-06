@@ -1,6 +1,7 @@
 import { get } from "@/sanity/lib/client";
 import { queryTenders } from "@/sanity/lib/queries";
 import AnnouncementComponent from "./announcement-component";
+import T from "@/components/t";
 
 export default async function TendersUpdatesSection() {
   const tenders = await get<any[]>(queryTenders);
@@ -32,7 +33,7 @@ export default async function TendersUpdatesSection() {
   if (latestTenders.length === 0) {
     return (
       <p className="text-sm text-gray-600 px-4">
-        No active tenders at the moment.
+        <T k="homeSections.updates.noTenders" />
       </p>
     );
   }
@@ -41,7 +42,7 @@ export default async function TendersUpdatesSection() {
     <AnnouncementComponent
       announcements={latestTenders}
       viewAllLink="/tenders"
-      viewAllText="View all Tenders"
+      viewAllText={<T k="homeSections.updates.viewAllTenders" />}
     />
   );
 }

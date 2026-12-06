@@ -18,7 +18,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useLanguage } from "@/i18n/language-provider";
 
 // ---------------------------------------------------------------------------
-// Action generation â€” fully indexes all nav items recursively
+// Action generation — fully indexes all nav items recursively
 // ---------------------------------------------------------------------------
 
 const generateActions = (
@@ -28,6 +28,7 @@ const generateActions = (
   interface Action {
     id: string;
     name: string;
+    keywords?: string;
     subtitle?: string;
     section: string;
     perform: () => void;
@@ -69,6 +70,9 @@ const generateActions = (
         actions.push({
           id: item.href,
           name: localizedTitle,
+          // Keep English searchable in every language (people often type
+          // "placements" even with the site in Hindi or Kannada).
+          keywords: [item.title, ...breadcrumb].join(" "),
           subtitle:
             localizedBreadcrumb.length > 0
               ? localizedBreadcrumb.join(" › ")
@@ -153,20 +157,17 @@ export default function CustomKBarProvider({
 }: {
   children: React.ReactNode;
 }) {
-  const { t, tEntry } = useLanguage();
-  const initialActions = useMemo(
-    () => generateActions(t, tEntry),
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-    []
-  );
+  const { t } = useLanguage();
 
+  // Actions are registered (and re-registered on language change) by
+  // KBarLocaleActions, so the provider starts empty to avoid duplicates.
   return (
-    <KBarProvider actions={initialActions}>
+    <KBarProvider actions={[]}>
       <KBarLocaleActions />
       <KBarPortal>
         <KBarPositioner className="z-50 bg-black/30 backdrop-blur-sm flex items-start justify-center pt-[10vh]">
           <KBarAnimator className="w-[92vw] max-w-[980px] rounded-2xl overflow-hidden shadow-2xl bg-white border border-gray-200/60">
-            {/* â”€â”€ Search input row â”€â”€ */}
+            {/* ── Search input row ── */}
             <div className="flex items-center gap-4 px-6 border-b border-gray-100">
               <svg
                 className="w-6 h-6 text-gray-400 flex-shrink-0"
@@ -191,7 +192,7 @@ export default function CustomKBarProvider({
               />
               <CloseButton />
             </div>
-            {/* â”€â”€ Results grid â”€â”€ */}
+            {/* ── Results grid ── */}
             <GridResults />
           </KBarAnimator>
         </KBarPositioner>
@@ -203,10 +204,11 @@ export default function CustomKBarProvider({
 
 function CloseButton() {
   const { query } = useKBar();
+  const { t } = useLanguage();
   return (
     <button
       onClick={() => query.toggle()}
-      aria-label="Close search"
+      aria-label={t("kbar.closeSearch", "Close search")}
       className="flex-shrink-0 flex items-center justify-center h-8 w-8 rounded-lg text-gray-400 hover:text-gray-700 hover:bg-gray-100 transition-colors duration-150"
     >
       <X size={18} />
@@ -215,7 +217,7 @@ function CloseButton() {
 }
 
 // ---------------------------------------------------------------------------
-// Grid results â€” multi-column, no scroll, keyboard-navigable
+// Grid results — multi-column, no scroll, keyboard-navigable
 // ---------------------------------------------------------------------------
 
 const MAX_PER_SECTION = 6;
@@ -229,6 +231,7 @@ type ActionItem = {
 };
 
 function GridResults() {
+  const { t, formatNumber } = useLanguage();
   const { results } = useMatches();
   const { query, searchQuery } = useKBar(state => ({
     searchQuery: state.searchQuery,
@@ -319,10 +322,10 @@ function GridResults() {
           </svg>
         </div>
         <p className="text-[17px] font-semibold text-gray-700 tracking-tight">
-          No pages found
+          {t("kbar.noPagesFound", "No pages found")}
         </p>
         <p className="mt-1.5 text-[14px] text-gray-400">
-          Try different keywords
+          {t("kbar.tryDifferentKeywords", "Try different keywords")}
         </p>
       </div>
     );
@@ -339,12 +342,26 @@ function GridResults() {
           ? "grid-cols-3"
           : "grid-cols-4";
 
+  const resultCount =
+    visibleItems.length === 1
+      ? t("kbar.resultCountOne", "{count} result", { count: formatNumber(1) })
+      : t("kbar.resultCountOther", "{count} results", {
+          count: formatNumber(visibleItems.length),
+        });
+  const resultSummary =
+    sections.length > 1
+      ? t("kbar.resultsAcrossSections", "{results} across {count} sections", {
+          results: resultCount,
+          count: formatNumber(sections.length),
+        })
+      : resultCount;
+
   // Running index across sections for keyboard nav
   let runningIndex = 0;
 
   return (
-    <div role="listbox" aria-label="Search results">
-      {/* â”€â”€ Column grid â”€â”€ */}
+    <div role="listbox" aria-label={t("kbar.searchResults", "Search results")}>
+      {/* ── Column grid ── */}
       <div
         className={`grid ${gridClass} divide-x divide-gray-100 border-b border-gray-100`}
       >
@@ -428,7 +445,9 @@ function GridResults() {
               {/* Overflow indicator */}
               {extra > 0 && (
                 <p className="mt-2 px-2.5 text-[11px] text-gray-400 select-none">
-                  +{extra} more — refine your search
+                  {t("kbar.moreResults", "+{count} more — refine your search", {
+                    count: formatNumber(extra),
+                  })}
                 </p>
               )}
             </div>
@@ -436,12 +455,12 @@ function GridResults() {
         })}
       </div>
 
-      {/* â”€â”€ Footer â”€â”€ */}
+      {/* ── Footer ── */}
       <div className="flex items-center justify-between px-6 py-2.5 text-[11px] text-gray-400 select-none bg-gray-50/60">
         <span className="text-gray-400">
           {isEmpty
-            ? "Browse all pages — start typing to filter"
-            : `${visibleItems.length} result${visibleItems.length !== 1 ? "s" : ""}${sections.length > 1 ? ` across ${sections.length} sections` : ""}`}
+            ? t("kbar.browseAll", "Browse all pages — start typing to filter")
+            : resultSummary}
         </span>
         <span className="flex items-center gap-4">
           <span className="flex items-center gap-1.5">
@@ -451,19 +470,19 @@ function GridResults() {
             <kbd className="rounded border border-gray-200 bg-white px-1.5 py-0.5 font-mono text-[10px] shadow-sm">
               ↓
             </kbd>
-            navigate
+            {t("kbar.navigateHint", "navigate")}
           </span>
           <span className="flex items-center gap-1.5">
             <kbd className="rounded border border-gray-200 bg-white px-1.5 py-0.5 font-mono text-[10px] shadow-sm">
               ↵
             </kbd>
-            open
+            {t("kbar.openHint", "open")}
           </span>
           <span className="flex items-center gap-1.5">
             <kbd className="rounded border border-gray-200 bg-white px-1.5 py-0.5 font-mono text-[10px] shadow-sm">
               ESC
             </kbd>
-            close
+            {t("kbar.closeHint", "close")}
           </span>
         </span>
       </div>

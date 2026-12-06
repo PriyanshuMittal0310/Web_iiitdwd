@@ -12,7 +12,7 @@ interface LanguageSwitcherProps {
 export default function LanguageSwitcher({
   variant = "topbar",
 }: LanguageSwitcherProps): JSX.Element {
-  const { locale, setLocale } = useLanguage();
+  const { locale, setLocale, t } = useLanguage();
 
   const handleSelect = (next: Locale) => {
     if (next === locale) return;
@@ -29,7 +29,7 @@ export default function LanguageSwitcher({
       <div
         className="flex items-center justify-between rounded-lg border border-gray-200 bg-gray-50 px-3 py-2.5"
         role="group"
-        aria-label="Language selector"
+        aria-label={t("header.languageSelector", "Language selector")}
       >
         <span className="flex items-center gap-2 text-xs font-medium text-gray-600">
           <Globe className="h-4 w-4 text-primary" />
@@ -44,6 +44,7 @@ export default function LanguageSwitcher({
                 type="button"
                 onClick={() => handleSelect(code)}
                 aria-label={LOCALE_LABELS[code].ariaLabel}
+                lang={code}
                 aria-pressed={active}
                 className={`rounded-md px-2.5 py-1 text-xs font-semibold transition-colors cursor-pointer ${
                   active
@@ -64,7 +65,7 @@ export default function LanguageSwitcher({
     <div
       className="inline-flex items-center gap-0.5 rounded-md border border-slate-600/60 bg-slate-900/30 px-1 py-0.5 flex-shrink-0"
       role="group"
-      aria-label="Language selector"
+      aria-label={t("header.languageSelector", "Language selector")}
     >
       <Globe className="h-3 w-3 text-slate-300 mx-1 hidden sm:block" />
       {SUPPORTED_LOCALES.map(code => {
@@ -75,6 +76,7 @@ export default function LanguageSwitcher({
             type="button"
             onClick={() => handleSelect(code)}
             aria-label={LOCALE_LABELS[code].ariaLabel}
+            lang={code}
             aria-pressed={active}
             title={LOCALE_LABELS[code].native}
             className={`rounded px-1.5 py-0.5 text-[10px] sm:text-[11px] font-semibold leading-none transition-colors cursor-pointer ${

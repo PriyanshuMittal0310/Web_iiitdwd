@@ -5,6 +5,12 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* Set by the pre-paint locale script in layout.tsx while a non-English
+   language is applied, so visitors never see a flash of English text. */
+html.locale-pending body {
+  visibility: hidden;
+}
+
 .font-roboto {
   font-family: "Roboto", "Noto Sans Devanagari", "Noto Sans Kannada", sans-serif;
   font-optical-sizing: auto;

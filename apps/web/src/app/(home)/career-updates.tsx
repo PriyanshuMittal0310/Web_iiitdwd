@@ -1,6 +1,7 @@
 import { get } from "@/sanity/lib/client";
 import { queryJobs } from "@/sanity/lib/queries";
 import AnnouncementComponent from "./announcement-component";
+import T from "@/components/t";
 
 export default async function CareerUpdatesSection() {
   const jobs = await get<any[]>(queryJobs);
@@ -31,7 +32,9 @@ export default async function CareerUpdatesSection() {
 
   if (latestJobs.length === 0) {
     return (
-      <p className="text-sm text-gray-600 px-4">No recent career updates.</p>
+      <p className="text-sm text-gray-600 px-4">
+        <T k="homeSections.updates.noCareers" />
+      </p>
     );
   }
 
@@ -39,7 +42,7 @@ export default async function CareerUpdatesSection() {
     <AnnouncementComponent
       announcements={latestJobs}
       viewAllLink="/careers"
-      viewAllText="View all Careers"
+      viewAllText={<T k="homeSections.updates.viewAllCareers" />}
     />
   );
 }
